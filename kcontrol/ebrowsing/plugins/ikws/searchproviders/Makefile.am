@@ -86,6 +86,7 @@ services_DATA = \
 		qt6.desktop \
 		qwant.desktop \
 		rae.desktop \
+		repology.desktop \
 		rfc.desktop \
 		rpmfind.desktop \
 		slackpkg.desktop \

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Keys=repology
+Name=Repology Project Search
+Query=https://repology.org/projects/?search=\\{@}
+X-TDE-ServiceTypes=SearchProvider
+Type=Service
+Category=Software

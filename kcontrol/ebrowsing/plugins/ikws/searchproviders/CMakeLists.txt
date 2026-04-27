@@ -31,8 +31,8 @@ tde_create_translated_desktop(
     pexels.desktop pgpkeys.desktop php.desktop pixabay_images.desktop
     pixabay_music.desktop pixabay_sfx.desktop pixabay_videos.desktop
     pkgs-org.desktop pling.desktop python2.desktop python3.desktop qt3.desktop
-    qt4.desktop qt5.desktop qt6.desktop qwant.desktop rae.desktop rfc.desktop
-    rpmfind.desktop slackpkg.desktop sourceforge.desktop srht.desktop
+    qt4.desktop qt5.desktop qt6.desktop qwant.desktop rae.desktop repology.desktop
+	rfc.desktop rpmfind.desktop slackpkg.desktop sourceforge.desktop srht.desktop
     startpage.desktop tdeapidocs.desktop tdegw.desktop tdewiki.desktop
     tmdb.desktop tqt.desktop trinity_look.desktop urbandic.desktop wiby.desktop
     wikimedia_commons.desktop wikipedia_de.desktop wikipedia_el.desktop
